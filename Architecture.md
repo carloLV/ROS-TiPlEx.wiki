@@ -2,7 +2,6 @@ In this chapter, I will give you more insight on the ROS-TiPlEx overview, as you
 # Layered
 ![LayerArch1](https://github.com/carloLV/ROS-TiPlEx/blob/master/images/layerArch1.png)
 ROS-TiPlEx is designed in a **layered architecture**. This approach gives us the chance to create different abstraction layers, each of them linked to a specific aspect of the software and to a precise type of user. furthermore, using this layered approach gives the possibility to rewrite some layers to adapt the software to other features, without modifying the entire code. The most interesting layer, in this case, is the *Layer 3*, because it is possible to replace it with a new one that acts as an interface for another software of Planning and Scheduling, instead of **PLATINUm**.
->>>>>>> cc5df155f56f554f59a2eafcac8fa3c36abeb9c2
 Here follows a brief description of the layers implemented. 
 ## Layer 0
 This is the lowest level and acts as an interface between a robot running ROS and ROS-TiPLEx. The most important thing of this layer is that is able to extract from the robot only the information needed to the P&S domain. So here it is the first layer of abstraction, from the robot to my software.
