@@ -1,4 +1,3 @@
-This is the installation
 # Prerequisites
 To install ROS-TiPlEx first of all you need a working version of ROS. This project has been developed on OS *Ubuntu 14-04 LTS*, on *ROS Indigo Igloo*. I suggest to use same ROS distro, and if possible same OS. Installation of Indigo is [here](http://wiki.ros.org/indigo).
 Besides ROS and the OS, I used [catkin tools](https://catkin-tools.readthedocs.io/en/latest/) to build packages. Using the old version of the building system coul work as well, but it is preferable to use the new building system, as it is more efficient and has more feature if compared to the ld one.
