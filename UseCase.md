@@ -20,14 +20,14 @@ In a new terminal, to start the comunication between ROS on the robot and the RO
 **`rosrun robot_knowledge_base back_robot_side.py`**  
 Now on your browser (I used Chrome) go to **localhost:9000** and chose your side, in this case *robot_side*. Here starts the configuration, that will be explained using some screenshots.
 ## Define your SV
-![clientR0](https://github.com/carloLV/ROS-TiPlEx/blob/master/images/clientR01.png)
+![Robot Scenario](https://github.com/carloLV/ROS-TiPlEx/blob/master/images/robotExpert.gif)
 As a robot expert and a knower of the domain of application, I expected that you know the capabilities of your robot and know precisely what kind of actions it will perform.
 So here in the first box it is possible to insert the **unique** string that will be used as ID of one your State Variable. In the next section all the inserted State Var will be displayed and clicking on them is possible to edit each one (see next section). The button permits to have a summary of what info has been inserted in ROS-Tiplex.
 ## Edit your SV
-![clientR1](https://github.com/carloLV/ROS-TiPlEx/blob/master/images/clientR02.png)
 In the add link section is possible insert all the edges between the states of the State Var. For planning purpose, each edge has a ROS topic assigned, and it is part of the job of the robot expert to fill this space. In practice, to change state an action should occur, and actions in ROS are defined using topics (and messages). To insert a link just put the two states in the boxes and press **Add link**.  
 Once you have inserted all links, click **Show graph** and your SV associated graph will be displayed. Now, clicking in each node, you can add info to them using the input box on the right of the screen. Once the node has been edited, it will turn in green. When all node are green you can confirm data with the button provided.
 ## Resume and confirm
-![clientR2](https://github.com/carloLV/ROS-TiPlEx/blob/master/images/clientR03.png)
 Here all your SV will be displayed, with their info. You can read that and in the next section it is possible to add *synchronization rules*. These rules will define the constraints between 2 SV and it is supposed that the robot expert knows which kind of constraints occur. Once all it is defined we will send data to the MongoDB with the button **Send 2 DB**. 
+# Use the interface: Robot Expert
+![Planner Scenario](https://github.com/carloLV/ROS-TiPlEx/blob/master/images/planningExpert.gif)
 
